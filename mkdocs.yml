@@ -144,19 +144,19 @@ markdown_extensions:
   - pymdownx.caret
   - footnotes
   
-  - pymdownx.betterem:
-      smart_enable: all
-  - pymdownx.emoji:
-      emoji_index: !!python/name:material.extensions.emoji.twemoji
-      emoji_generator: !!python/name:materialx.emoji.to_svg
-  - pymdownx.tabbed:
-      alternate_style: true 
-  - pymdownx.tasklist:
-      custom_checkbox: true
-  - pymdownx.highlight:
-      anchor_linenums: true
-  - pymdownx.arithmatex:
-      generic: true
+  # - pymdownx.betterem:
+  #     smart_enable: all
+  # - pymdownx.emoji:
+  #     emoji_index: !!python/name:material.extensions.emoji.twemoji
+  #     emoji_generator: !!python/name:materialx.emoji.to_svg
+  # - pymdownx.tabbed:
+  #     alternate_style: true 
+  # - pymdownx.tasklist:
+  #     custom_checkbox: true
+  # - pymdownx.highlight:
+  #     anchor_linenums: true
+  # - pymdownx.arithmatex:
+  #     generic: true
 
 # 其他配置
 extra:
